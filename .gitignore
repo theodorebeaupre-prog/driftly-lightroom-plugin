@@ -1,0 +1,32 @@
+# Lightroom Plugin Git Ignore
+
+# Logs and transient data
+*.log
+*.txt
+*.tmp
+*.bak
+
+# Lightroom Specific
+# If you use the SDK tools to generate translation files
+TranslatedStrings.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local Settings
+Settings-local.lua
